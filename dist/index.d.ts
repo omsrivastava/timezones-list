@@ -5,5 +5,5 @@ interface TimeZone {
     utc: string;
 }
 export { TimeZone };
-declare const _default: TimeZone[];
-export default _default;
+export declare const timezones: TimeZone[];
+export default timezones;

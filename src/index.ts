@@ -1,4 +1,4 @@
-import timezones from "./timezones.json";
+import tzs from "./timezones.json";
 
 interface TimeZone {
   label: string;
@@ -8,4 +8,5 @@ interface TimeZone {
 }
 
 export { TimeZone };
-export default timezones as TimeZone[];
+export const timezones = tzs as TimeZone[];
+export default timezones;
